@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500&display=swap');
+
+:root {
+    --main-color: #222;
+    --accent-color: #f7d56b;
+    --bg-color: #fff;
+    --text-color: #555;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+.header {
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 20px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.slider {
+    width: 1000px;
+    height: 800px;
+    overflow: hidden;
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.slides {
+    display: flex;
+    width: 500%;
+    height: 100%;
+    animation: slide 20s infinite;
+}
+
+.slide {
+    width: 20%;
+    transition: 0.5s;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.navigation-manual {
+    position: absolute;
+    width: 100%;
+    margin-top: -40px;
+    display: flex;
+    justify-content: center;
+}
+
+.manual-btn {
+    border: 2px solid #fff;
+    padding: 5px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.35s;
+    margin: 0 5px;
+}
+
+.manual-btn:hover {
+    background: #fff;
+}
+
+/* Анимация */
+@keyframes slide {
+    0% { margin-left: 0; }
+    20% { margin-left: 0; }
+    25% { margin-left: -100%; }
+    45% { margin-left: -100%; }
+    50% { margin-left: -200%; }
+    70% { margin-left: -200%; }
+    75% { margin-left: -300%; }
+    95% { margin-left: -300%; }
+    100% { margin-left: 0; }
+}
+.hero-image {
+size: 120px;
+scale: 0.8;
+position: relative;
+    bottom: 100px;
+}
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--main-color);
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+.hero {
+    height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 150px;
+    background: linear-gradient(to bottom, #fdf7e3, #fff);
+}
+.hero-text {
+    position: relative;
+    bottom: 100px;
+}
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--main-color);
+}
+
+.hero-text span {
+    color: var(--accent-color);
+}
+
+.hero-text p {
+    max-width: 400px;
+    margin: 20px 0;
+}
+
+.btn {
+    background: var(--main-color);
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+.plants {
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+.plant-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.plant-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 220px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.plant-card:hover {
+    transform: translateY(-5px);
+}
+
+.plant-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+.flower-day {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: #222;
+    color: #fff;
+    padding: 80px 50px;
+}
+
+.flower-info {
+    max-width: 400px;
+}
+
+.flower-info h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+}
+
+.reviews {
+    text-align: center;
+    padding: 70px 0;
+}
+
+.review-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.review-card {
+    background: #f9f9f9;
+    border-radius: 15px;
+    width: 250px;
+    padding: 20px;
+}
+
+.review-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+.footer {
+    text-align: center;
+    background: #fafafa;
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #777;
+}
+.video{
+    justify-content: center;
+    display: flex;
+}
